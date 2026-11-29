@@ -27,8 +27,6 @@ Using several pulses per half-cycle reduces unwanted harmonics (the extra freque
 The simulation produced the expected pulsed voltage waveforms and smooth load currents for both inverters. The measured RMS output voltages were about 2.79 V and 1.41 V. Full results and waveform plots are in the project report.
 
 ## Files
-- `23JE0253_Project_8.slx`: the Simulink model
-- `23JE0253_Project.pdf`: the project report with theory, circuit diagrams, and waveforms
+- `Half and Full_inverter simulink.slx`: the Simulink model
+- `half and full bridge inverter.pdf`: the project report with theory, circuit diagrams, and waveforms
 
-## Author
-Budthula Dheeraj, B.Tech Electrical Engineering, IIT (ISM) Dhanbad
